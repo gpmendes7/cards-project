@@ -6,5 +6,8 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  title = 'cards-project';
+  onCardButtonClicked() {
+    console.log('onCardButtonClicked');
+    //Chamada HTTP
+  }
 }
